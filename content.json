@@ -9,7 +9,6 @@
       "title": "Поддержать леди",
       "subtitle": "Донат через DonationAlerts",
       "url": "https://www.donationalerts.com/r/stefaa_69",
-      "image": "/media/btn-heart.jpg",
       "main": true
     },
     {
@@ -30,7 +29,6 @@
       "title": "Написать Стефании",
       "subtitle": "Сообщение в мой Telegram-канал",
       "url": "https://t.me/stefanya_live?direct",
-      "image": "/media/btn-kiss.jpg",
       "main": false
     }
   ],
