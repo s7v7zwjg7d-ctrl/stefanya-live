@@ -9,26 +9,28 @@
       "title": "Поддержать леди",
       "subtitle": "Донат через DonationAlerts",
       "url": "https://www.donationalerts.com/r/stefaa_69",
+      "image": "/media/btn-donate.jpg",
       "main": true
     },
     {
       "title": "Мой Telegram",
       "subtitle": "Закулисье и досье женихов",
       "url": "https://t.me/stefanya_live",
-      "image": "/media/fur.jpg",
+      "image": "/media/btn-telegram.jpg",
       "main": false
     },
     {
       "title": "Мой TikTok",
       "subtitle": "Ищу мужа в прямом эфире",
       "url": "https://www.tiktok.com/@stefaa_69",
-      "image": "/media/avatar.jpg",
+      "image": "/media/btn-tiktok.jpg",
       "main": false
     },
     {
       "title": "Написать Стефании",
       "subtitle": "Сообщение в мой Telegram-канал",
       "url": "https://t.me/stefanya_live?direct",
+      "image": "/media/btn-write.jpg",
       "main": false
     }
   ],
