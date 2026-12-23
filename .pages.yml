@@ -54,7 +54,7 @@ content:
             required: true
           - name: image
             label: Фото в кружке
-            description: Если пусто, будут губы
+            description: Если пусто, кнопка будет без картинки, а у главной винной появятся губы
             type: image
           - name: main
             label: Главная винная кнопка

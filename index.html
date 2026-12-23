@@ -44,6 +44,7 @@ h1{font-size:clamp(50px,16.6vw,92px);text-align:center;letter-spacing:-.01em}
 .links img,.links svg{width:76px;height:76px;border-radius:50%;object-fit:cover;display:block}
 .links b{display:block;font:400 23px/1.15 var(--display)}
 .links span span{display:block;margin-top:2px;font-size:15px}
+.links .plain{grid-template-columns:1fr;padding:8px 28px;text-align:center}
 .links .give{background:linear-gradient(165deg,#7d1734,var(--wine) 65%);color:#fff0ee;box-shadow:0 18px 30px -16px rgb(77 10 32/.8),inset 0 1px 0 rgb(255 255 255/.28)}
 .links svg{background:var(--powder);padding:14px;fill:var(--lip)}
 
@@ -89,6 +90,7 @@ h1{font-size:clamp(50px,16.6vw,92px);text-align:center;letter-spacing:-.01em}
         <a class="give" href="https://www.donationalerts.com/r/stefaa_69"><svg class="lips" viewBox="0 0 100 62" aria-hidden="true"><use href="#lips"/></svg><span><b>Поддержать леди</b><span>Донат через DonationAlerts</span></span></a>
         <a href="https://t.me/stefanya_live"><img src="media/fur.jpg" alt=""><span><b>Мой Telegram</b><span>Закулисье и досье женихов</span></span></a>
         <a href="https://www.tiktok.com/@stefaa_69"><img src="media/avatar.jpg" alt=""><span><b>Мой TikTok</b><span>Ищу мужа в прямом эфире</span></span></a>
+        <a class="plain" href="https://t.me/stefanya_live?direct"><span><b>Написать Стефании</b><span>Сообщение в мой Telegram-канал</span></span></a>
       </nav>
     </section>
     <section class="lux" id="support">
@@ -129,6 +131,7 @@ h1{font-size:clamp(50px,16.6vw,92px);text-align:center;letter-spacing:-.01em}
       const a=document.createElement('a');a.href=safe(l.url);
       if(l.main)a.className='give';
       if(l.image){const i=new Image();i.src=media(l.image);i.alt='';a.append(i)}
+      else if(!l.main)a.className='plain';
       else a.insertAdjacentHTML('beforeend','<svg class="lips" viewBox="0 0 100 62" aria-hidden="true"><use href="#lips"/></svg>');
       const box=document.createElement('span'),b=document.createElement('b');b.textContent=l.title;box.append(b);
       if(l.subtitle){const s=document.createElement('span');s.textContent=l.subtitle;box.append(s)}
