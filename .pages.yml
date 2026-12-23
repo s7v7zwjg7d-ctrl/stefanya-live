@@ -1,0 +1,81 @@
+media:
+  input: media
+  output: /media
+  rename: safe
+  extensions: [jpg, jpeg, png, webp, mp4]
+
+content:
+  - name: site
+    label: Мой сайт
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: name
+        label: Имя крупно
+        type: string
+        required: true
+      - name: motto
+        label: Фраза под именем
+        type: text
+      - name: schedule
+        label: Время эфиров
+        type: string
+      - name: video
+        label: Видео вверху
+        description: Вертикальное, MP4, лучше до 5 МБ
+        type: file
+        options:
+          extensions: [mp4]
+      - name: poster
+        label: Фото, пока видео загружается
+        type: image
+      - name: links
+        label: Кнопки
+        type: object
+        list:
+          min: 1
+          max: 8
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: Текст кнопки
+            type: string
+            required: true
+          - name: subtitle
+            label: Подпись
+            type: string
+          - name: url
+            label: Ссылка
+            description: Целиком, начиная с https://
+            type: string
+            required: true
+          - name: image
+            label: Фото в кружке
+            description: Если пусто, будут губы
+            type: image
+          - name: main
+            label: Главная винная кнопка
+            type: boolean
+      - name: support
+        label: Блок поддержки внизу
+        type: object
+        fields:
+          - name: image
+            label: Фото
+            type: image
+          - name: title
+            label: Заголовок
+            type: string
+          - name: text
+            label: Текст
+            type: text
+          - name: button
+            label: Текст кнопки
+            type: string
+          - name: url
+            label: Ссылка на донат
+            description: Целиком, начиная с https://
+            type: string

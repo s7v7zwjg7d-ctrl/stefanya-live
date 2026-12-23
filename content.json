@@ -1,0 +1,37 @@
+{
+  "name": "STEFANYA",
+  "motto": "Приличные люди сюда случайно не попадают. Располагайтесь.",
+  "schedule": "Эфиры в 22:00 МСК / 20:00 Европа",
+  "video": "/media/stefanya.mp4",
+  "poster": "/media/poster.jpg",
+  "links": [
+    {
+      "title": "Поддержать леди",
+      "subtitle": "Донат через DonationAlerts",
+      "url": "https://www.donationalerts.com/r/stefaa_69",
+      "image": "",
+      "main": true
+    },
+    {
+      "title": "Мой Telegram",
+      "subtitle": "Закулисье и досье женихов",
+      "url": "https://t.me/stefanya_live",
+      "image": "/media/fur.jpg",
+      "main": false
+    },
+    {
+      "title": "Мой TikTok",
+      "subtitle": "Ищу мужа в прямом эфире",
+      "url": "https://www.tiktok.com/@stefaa_69",
+      "image": "/media/avatar.jpg",
+      "main": false
+    }
+  ],
+  "support": {
+    "image": "/media/heart.jpg",
+    "title": "Сердце моё, кошелёк ваш",
+    "text": "Парики, ресницы и платья сами себя не купят. Твой донат помогает шоу, а я запоминаю всех, кто был щедр. И кто не был, тоже.",
+    "button": "Побаловать леди",
+    "url": "https://www.donationalerts.com/r/stefaa_69"
+  }
+}
