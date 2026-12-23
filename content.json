@@ -1,7 +1,7 @@
 {
   "name": "STEFANYA",
   "motto": "Приличные люди сюда случайно не попадают. Располагайтесь.",
-  "schedule": "Эфиры в 22:00 МСК / 20:00 Европа",
+  "schedule": "Эфиры в 22:00 МСК / 20:00 Европа ",
   "video": "/media/stefanya.mp4",
   "poster": "/media/poster.jpg",
   "links": [
@@ -9,7 +9,6 @@
       "title": "Поддержать леди",
       "subtitle": "Донат через DonationAlerts",
       "url": "https://www.donationalerts.com/r/stefaa_69",
-      "image": "",
       "main": true
     },
     {
